@@ -38,7 +38,7 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 | Redmi Note 10 Pro | `sweet` | [stahed](https://github.com/sm6150-dreams) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/RedmiNote10ProCHAT) |
 | POCO F7 | `onyx` | [jonhlcsgm](https://github.com/jonhlcsgm) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/onyxmodding) |
 | Nothing Phone (3a) / (3a) Pro | `asteroids` | [Aniket](https://github.com/Ani4k) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Aniket_builds) |
-| POCO F5 | `marble` | Ashwani | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/ashwani_marble) |
+| POCO F5 | `marble` | [Ashwani](https://github.com/beingashwani) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/ashwani_marble) |
 
 <!-- /gen:devices -->
 
