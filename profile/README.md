@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Resurrected Remix: back from the dead.">
 
-<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 11 devices">
+<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 12 devices">
 
 The ROM that defined customization is back. Rebuilt on LineageOS 24 with **Remixer** at its heart, plus the best ideas from the ROMs we love, made to feel like RR.
 
@@ -39,6 +39,7 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 | POCO F7 | `onyx` | [jonhlcsgm](https://github.com/jonhlcsgm) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/onyxmodding) |
 | Nothing Phone (3a) / (3a) Pro | `asteroids` | [Aniket](https://github.com/Ani4k) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Aniket_builds) |
 | POCO F5 | `marble` | [Ashwani](https://github.com/beingashwani) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/ashwani_marble) |
+| Motorola G82 5G | `rhodep` | [Akky](https://github.com/Akkyhere) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/akkybuildsdiscussion) |
 
 <!-- /gen:devices -->
 
