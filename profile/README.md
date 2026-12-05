@@ -40,7 +40,7 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 | Nothing Phone (3a) / (3a) Pro | `asteroids` | [Aniket](https://github.com/Ani4k) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Aniket_builds) |
 | POCO F5 | `marble` | [Ashwani](https://github.com/beingashwani) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/ashwani_marble) |
 | Motorola G82 5G | `rhodep` | [Akky](https://github.com/Akkyhere) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/akkybuildsdiscussion) |
-| Motorola Edge+ (2023) / Edge 40 Pro | `rtwo` | [SyRkLeS](https://github.com/Syrkles217) | <img src="assets/alive.svg" alt="Alive"> |  |
+| Motorola Edge+ (2023) / Edge 40 Pro | `rtwo` | [SyRkLeS](https://github.com/Syrkles217) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/rtwocommunty/2) |
 
 <!-- /gen:devices -->
 
