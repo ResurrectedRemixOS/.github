@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Resurrected Remix: back from the dead.">
 
-<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 15 devices">
+<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 16 devices">
 
 The ROM that defined customization is back. Rebuilt on LineageOS 24 with **Remixer** at its heart, plus the best ideas from the ROMs we love, made to feel like RR.
 
@@ -43,6 +43,7 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 | Motorola Edge+ (2023) / Edge 40 Pro | `rtwo` | [SyRkLeS](https://github.com/Syrkles217) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/rtwocommunty/2) |
 | Pixel 9 Pro XL | `komodo` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> |  |
 | OnePlus Nord 5 | `lexus` | [stahed](https://github.com/sm6150-dreams) | <img src="assets/alive.svg" alt="Alive"> |  |
+| Redmi K20 Pro / Mi 9T Pro | `raphael` | [Bulla](https://github.com/bulla0x) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Genhodee) |
 
 <!-- /gen:devices -->
 
