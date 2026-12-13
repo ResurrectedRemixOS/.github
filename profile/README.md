@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Resurrected Remix: back from the dead.">
 
-<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 16 devices">
+<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 20 devices">
 
 The ROM that defined customization is back. Rebuilt on LineageOS 24 with **Remixer** at its heart, plus the best ideas from the ROMs we love, made to feel like RR.
 
@@ -44,6 +44,10 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 | Pixel 9 Pro XL | `komodo` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> |  |
 | OnePlus Nord 5 | `lexus` | [stahed](https://github.com/sm6150-dreams) | <img src="assets/alive.svg" alt="Alive"> |  |
 | Redmi K20 Pro / Mi 9T Pro | `raphael` | [Bulla](https://github.com/bulla0x) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Genhodee) |
+| Pixel 10 | `frankel` | [EliteDarkKaiser](https://github.com/austineyoung2000) | <img src="assets/alive.svg" alt="Alive"> |  |
+| Pixel 10 Pro | `blazer` | [EliteDarkKaiser](https://github.com/austineyoung2000) | <img src="assets/alive.svg" alt="Alive"> |  |
+| Pixel 10 Pro XL | `mustang` | [EliteDarkKaiser](https://github.com/austineyoung2000) | <img src="assets/alive.svg" alt="Alive"> |  |
+| Pixel 10 Pro Fold | `rango` | [EliteDarkKaiser](https://github.com/austineyoung2000) | <img src="assets/alive.svg" alt="Alive"> |  |
 
 <!-- /gen:devices -->
 
