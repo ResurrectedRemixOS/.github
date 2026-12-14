@@ -51,9 +51,9 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 | Mi 11X Pro / Redmi K40 Pro | `haydn` | [hijack](https://github.com/kichukic) | <img src="assets/alive.svg" alt="Alive"> |  |
 | Redmi Note 9S / 9 Pro / 9 Pro Max / POCO M2 Pro | `miatoll` | [Saamitk](https://github.com/Saamitk) | <img src="assets/alive.svg" alt="Alive"> |  |
 | OnePlus 12 | `waffle` | [MeanJean](https://github.com/jeanrivera) | <img src="assets/alive.svg" alt="Alive"> |  |
-| Pixel 7 | `panther` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> |  |
-| Pixel 7 Pro | `cheetah` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> |  |
-| Pixel 7a | `lynx` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> |  |
+| Pixel 7 | `panther` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
+| Pixel 7 Pro | `cheetah` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
+| Pixel 7a | `lynx` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
 | Pixel 8 | `shiba` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> |  |
 | Pixel 8 Pro | `husky` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> |  |
 | Pixel 8a | `akita` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> |  |
