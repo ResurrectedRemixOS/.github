@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Resurrected Remix: back from the dead.">
 
-<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 20 devices">
+<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 21 devices">
 
 The ROM that defined customization is back. Rebuilt on LineageOS 24 with **Remixer** at its heart, plus the best ideas from the ROMs we love, made to feel like RR.
 
@@ -45,6 +45,7 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 | OnePlus Nord 5 | `lexus` | [stahed](https://github.com/sm6150-dreams) | <img src="assets/alive.svg" alt="Alive"> |  |
 | Redmi K20 Pro / Mi 9T Pro | `raphael` | [Bulla](https://github.com/bulla0x) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Genhodee) |
 | Redmi Note 9S / 9 Pro / 9 Pro Max / POCO M2 Pro | `miatoll` | [Saamitk](https://github.com/Saamitk) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/samsstuffs) |
+| OnePlus 12 | `waffle` | [MeanJean](https://github.com/jeanrivera) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/RRwaffle) |
 | Pixel 7 | `panther` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
 | Pixel 7 Pro | `cheetah` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
 | Pixel 7a | `lynx` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
