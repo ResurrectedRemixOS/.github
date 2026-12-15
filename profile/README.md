@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" width="100%" alt="Resurrected Remix: back from the dead.">
 
-<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 21 devices">
+<img src="assets/badges.svg" alt="Android 17, LineageOS 24, branch rr-17.0, 25 devices">
 
 The ROM that defined customization is back. Rebuilt on LineageOS 24 with **Remixer** at its heart, plus the best ideas from the ROMs we love, made to feel like RR.
 
@@ -49,6 +49,10 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 | Pixel 7 | `panther` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
 | Pixel 7 Pro | `cheetah` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
 | Pixel 7a | `lynx` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
+| Pixel 8 | `shiba` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+YQQx3wSUWj41N2Qx) |
+| Pixel 8 Pro | `husky` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+YQQx3wSUWj41N2Qx) |
+| Pixel 8a | `akita` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+YQQx3wSUWj41N2Qx) |
+| Pixel Tablet | `tangorpro` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+YQQx3wSUWj41N2Qx) |
 
 <!-- /gen:devices -->
 
