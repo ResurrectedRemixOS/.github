@@ -28,35 +28,35 @@ Also inside: Game Space, Haptic Remix, Nightstand, edge lighting, big folders an
 
 | Device | Codename | Maintainer | Status | Help |
 |---|---|---|---|---|
-| OnePlus 13 | `dodge` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/OP13CustomRoms/3) |
-| OnePlus 11 | `salami` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/OnePlus11CustomRoms/7739) |
-| POCO F8 Ultra / Redmi K90 Pro Max | `myron` | [Kill3rEz](https://github.com/Kill3rEz) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/rr_myron) |
-| Pixel 9a | `tegu` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> |  |
-| OnePlus 15 | `infiniti` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/RROP15) |
-| OnePlus 13R | `giulia` | [franlop77](https://github.com/chuspita) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/franlop77_roms) |
-| OnePlus Ace 5 | `giuliac` | [franlop77](https://github.com/chuspita) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/franlop77_roms) |
-| Redmi Note 10 Pro | `sweet` | [stahed](https://github.com/sm6150-dreams) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/RedmiNote10ProCHAT) |
-| POCO F7 | `onyx` | [jonhlcsgm](https://github.com/jonhlcsgm) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/onyxmodding) |
-| Nothing Phone (3a) / (3a) Pro | `asteroids` | [Aniket](https://github.com/Ani4k) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Aniket_builds) |
-| POCO F5 | `marble` | [Ashwani](https://github.com/beingashwani) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/ashwani_marble) |
-| Motorola G82 5G | `rhodep` | [Akky](https://github.com/Akkyhere) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/akkybuildsdiscussion) |
-| Motorola Edge+ (2023) / Edge 40 Pro | `rtwo` | [SyRkLeS](https://github.com/Syrkles217) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/rtwocommunty/2) |
-| Pixel 9 Pro XL | `komodo` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> |  |
-| OnePlus Nord 5 | `lexus` | [stahed](https://github.com/sm6150-dreams) | <img src="assets/alive.svg" alt="Alive"> |  |
-| Redmi K20 Pro / Mi 9T Pro | `raphael` | [Bulla](https://github.com/bulla0x) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Genhodee) |
 | Pixel 10 | `frankel` | [EliteDarkKaiser](https://github.com/austineyoung2000) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+E67IdG0vR0gzZWEx) |
 | Pixel 10 Pro | `blazer` | [EliteDarkKaiser](https://github.com/austineyoung2000) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+E67IdG0vR0gzZWEx) |
 | Pixel 10 Pro XL | `mustang` | [EliteDarkKaiser](https://github.com/austineyoung2000) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+E67IdG0vR0gzZWEx) |
 | Pixel 10 Pro Fold | `rango` | [EliteDarkKaiser](https://github.com/austineyoung2000) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+E67IdG0vR0gzZWEx) |
-| Redmi Note 9S / 9 Pro / 9 Pro Max / POCO M2 Pro | `miatoll` | [Saamitk](https://github.com/Saamitk) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/samsstuffs) |
-| OnePlus 12 | `waffle` | [MeanJean](https://github.com/jeanrivera) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/RRwaffle) |
-| Pixel 7 | `panther` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
-| Pixel 7 Pro | `cheetah` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
-| Pixel 7a | `lynx` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
+| Pixel 9 Pro XL | `komodo` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> |  |
+| Pixel 9a | `tegu` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> |  |
 | Pixel 8 | `shiba` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+YQQx3wSUWj41N2Qx) |
 | Pixel 8 Pro | `husky` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+YQQx3wSUWj41N2Qx) |
 | Pixel 8a | `akita` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+YQQx3wSUWj41N2Qx) |
+| Pixel 7 | `panther` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
+| Pixel 7 Pro | `cheetah` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
+| Pixel 7a | `lynx` | [Duhjoker](https://github.com/Biohazardousrom) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+hrU8HhsMKHhlODQ5) |
 | Pixel Tablet | `tangorpro` | [Jrcable2](https://github.com/Jrcable1) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/+YQQx3wSUWj41N2Qx) |
+| OnePlus 15 | `infiniti` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/RROP15) |
+| OnePlus 13 | `dodge` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/OP13CustomRoms/3) |
+| OnePlus 13R | `giulia` | [franlop77](https://github.com/chuspita) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/franlop77_roms) |
+| OnePlus Ace 5 | `giuliac` | [franlop77](https://github.com/chuspita) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/franlop77_roms) |
+| OnePlus Nord 5 | `lexus` | [stahed](https://github.com/sm6150-dreams) | <img src="assets/alive.svg" alt="Alive"> |  |
+| OnePlus 12 | `waffle` | [MeanJean](https://github.com/jeanrivera) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/RRwaffle) |
+| OnePlus 11 | `salami` | [OscarM1019](https://github.com/osm1019) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/OnePlus11CustomRoms/7739) |
+| POCO F8 Ultra / Redmi K90 Pro Max | `myron` | [Kill3rEz](https://github.com/Kill3rEz) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/rr_myron) |
+| POCO F7 | `onyx` | [jonhlcsgm](https://github.com/jonhlcsgm) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/onyxmodding) |
+| POCO F5 | `marble` | [Ashwani](https://github.com/beingashwani) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/ashwani_marble) |
+| Redmi Note 10 Pro | `sweet` | [stahed](https://github.com/sm6150-dreams) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/RedmiNote10ProCHAT) |
+| Redmi Note 9S / 9 Pro / 9 Pro Max / POCO M2 Pro | `miatoll` | [Saamitk](https://github.com/Saamitk) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/samsstuffs) |
+| Redmi K20 Pro / Mi 9T Pro | `raphael` | [Bulla](https://github.com/bulla0x) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Genhodee) |
+| Motorola Edge+ (2023) / Edge 40 Pro | `rtwo` | [SyRkLeS](https://github.com/Syrkles217) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/rtwocommunty/2) |
+| Motorola G82 5G | `rhodep` | [Akky](https://github.com/Akkyhere) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/akkybuildsdiscussion) |
+| Nothing Phone (3a) / (3a) Pro | `asteroids` | [Aniket](https://github.com/Ani4k) | <img src="assets/alive.svg" alt="Alive"> | [Telegram](https://t.me/Aniket_builds) |
 
 <!-- /gen:devices -->
 
